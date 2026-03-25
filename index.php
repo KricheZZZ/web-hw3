@@ -1,9 +1,9 @@
 <?php
 // Настройки подключения к БД
 $db_host = 'localhost';
-$db_user = 'u82457';
-$db_pass = '7777166';       
-$db_name = 'u82457';
+$db_user = 'u82315';
+$db_pass = '6926251';       
+$db_name = 'u82315';
 
 // Подключение к MySQL
 try {

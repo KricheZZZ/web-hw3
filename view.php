@@ -68,7 +68,7 @@ try {
 </head>
 <body>
 <div class="container">
-    <h1>📊 Сохранённые анкеты</h1>
+    <h1>Сохранённые анкеты</h1>
     <p>Всего записей: <?= count($applications) ?></p>
 
      <table>
